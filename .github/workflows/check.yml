@@ -1,0 +1,34 @@
+name: tvbox-check
+
+on:
+  schedule:
+    - cron: '17 19 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 巡检
+        run: python3 check.py
+      - name: 提交变更
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then echo "no change"; exit 0; fi
+          git config user.name "tvbox-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A
+          git commit -m "chore: 直连源巡检 $(date -u +%F)"
+          git push
+      - name: 异常提醒
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          R="${RUNNER_TEMP}/removed.txt"
+          if [ ! -s "$R" ]; then exit 0; fi
+          N=$(gh issue list --state open --search "直连源异常 in:title" --json number --jq '.[0].number // empty')
+          if [ -n "$N" ]; then gh issue comment "$N" --body-file "$R"; else gh issue create --title "直连源异常" --body-file "$R"; fi
