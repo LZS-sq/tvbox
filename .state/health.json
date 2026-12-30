@@ -1,0 +1,161 @@
+{
+  "name": "影视·直连速取-12站",
+  "sites": [
+    {
+      "def": {
+        "key": "subocj.com",
+        "name": "影视·subocj",
+        "type": 1,
+        "api": "https://subocj.com/api.php/provide/vod",
+        "searchable": 1,
+        "quickSearch": 1
+      },
+      "fail": 0,
+      "ok": "2026-12-30",
+      "active": true
+    },
+    {
+      "def": {
+        "key": "api.changzhang.tv",
+        "name": "影视·厂长采集",
+        "type": 1,
+        "api": "https://api.changzhang.tv/api.php/provide/vod",
+        "searchable": 1,
+        "quickSearch": 1
+      },
+      "fail": 0,
+      "ok": "2026-12-30",
+      "active": true
+    },
+    {
+      "def": {
+        "key": "jszyapicj.com",
+        "name": "影视·极速",
+        "type": 1,
+        "api": "https://jszyapicj.com/api.php/provide/vod",
+        "searchable": 1,
+        "quickSearch": 1
+      },
+      "fail": 0,
+      "ok": "2026-12-30",
+      "active": true
+    },
+    {
+      "def": {
+        "key": "api.ffzyapi.com",
+        "name": "影视·非凡",
+        "type": 1,
+        "api": "https://api.ffzyapi.com/api.php/provide/vod",
+        "searchable": 1,
+        "quickSearch": 1
+      },
+      "fail": 0,
+      "ok": "2026-12-30",
+      "active": true
+    },
+    {
+      "def": {
+        "key": "api.guangsuapi.com",
+        "name": "影视·光速",
+        "type": 1,
+        "api": "https://api.guangsuapi.com/api.php/provide/vod",
+        "searchable": 1,
+        "quickSearch": 1
+      },
+      "fail": 0,
+      "ok": "2026-12-30",
+      "active": true
+    },
+    {
+      "def": {
+        "key": "www.hongniuzy2.com",
+        "name": "影视·红牛",
+        "type": 1,
+        "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+        "searchable": 1,
+        "quickSearch": 1
+      },
+      "fail": 0,
+      "ok": "2026-12-30",
+      "active": true
+    },
+    {
+      "def": {
+        "key": "api.juliang.live",
+        "name": "影视·巨量",
+        "type": 1,
+        "api": "https://api.juliang.live/api/provide/vod",
+        "searchable": 1,
+        "quickSearch": 1
+      },
+      "fail": 0,
+      "ok": "2026-12-30",
+      "active": true
+    },
+    {
+      "def": {
+        "key": "www.mdzyapi.com",
+        "name": "影视·魔都",
+        "type": 1,
+        "api": "https://www.mdzyapi.com/api.php/provide/vod",
+        "searchable": 1,
+        "quickSearch": 1
+      },
+      "fail": 0,
+      "ok": "2026-12-30",
+      "active": true
+    },
+    {
+      "def": {
+        "key": "360zy.com",
+        "name": "影视·360",
+        "type": 1,
+        "api": "https://360zy.com/api.php/provide/vod",
+        "searchable": 1,
+        "quickSearch": 1
+      },
+      "fail": 0,
+      "ok": "2026-12-30",
+      "active": true
+    },
+    {
+      "def": {
+        "key": "apibfzy.com",
+        "name": "影视·BF",
+        "type": 1,
+        "api": "https://apibfzy.com/api.php/provide/vod",
+        "searchable": 1,
+        "quickSearch": 1
+      },
+      "fail": 0,
+      "ok": "2026-12-30",
+      "active": true
+    },
+    {
+      "def": {
+        "key": "api.dyttcj.com",
+        "name": "影视·电影天堂",
+        "type": 1,
+        "api": "https://api.dyttcj.com/api.php/provide/vod",
+        "searchable": 1,
+        "quickSearch": 1
+      },
+      "fail": 0,
+      "ok": "2026-12-30",
+      "active": true
+    },
+    {
+      "def": {
+        "key": "jinyingzy.com",
+        "name": "影视·金鹰",
+        "type": 1,
+        "api": "https://jinyingzy.com/api.php/provide/vod",
+        "searchable": 1,
+        "quickSearch": 1
+      },
+      "fail": 0,
+      "ok": "2026-12-30",
+      "active": true
+    }
+  ]
+}
