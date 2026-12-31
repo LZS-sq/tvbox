@@ -97,5 +97,13 @@
       "searchable": 1,
       "quickSearch": 1
     }
+  ],
+  "lives": [
+    {
+      "name": "高清直播",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/LZS-sq/tvbox/main/live_hd.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml"
+    }
   ]
 }
