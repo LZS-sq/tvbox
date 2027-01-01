@@ -1,0 +1,324 @@
+{
+ "name": "影视·明文精选-24站",
+ "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/LZS-sq/tvbox/main/jar/fan.jar;md5;88c55af008dbd9344f3cf95e6f426a2a",
+ "wallpaper": "https://www.loliapi.com/acg/",
+ "parses": [
+  {
+   "name": "王",
+   "type": 1,
+   "url": "http://122.228.84.103:7777/api/?key=4Dk5tdayvY6NZufEMG&url="
+  },
+  {
+   "name": "二",
+   "type": 1,
+   "url": "http://110.42.7.182:880/api/?key=7e84f07dc78fbb3406d64a1ab7d966b3&url="
+  },
+  {
+   "name": "小",
+   "type": 1,
+   "url": "http://43.136.176.188:91/api/?key=4ef232e96172b0bda78d393c695fe7c4&url="
+  },
+  {
+   "name": "帅",
+   "type": 1,
+   "url": "http://pan.qiaoji8.com/tvbox/neibu.php?url="
+  },
+  {
+   "name": "-咸鱼-",
+   "type": 0,
+   "url": "https://jx.xymp4.cc/?url=",
+   "ext": {
+    "header": {
+     "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.3124.68"
+    }
+   }
+  },
+  {
+   "name": "-虾米-",
+   "type": 0,
+   "url": "https://jx.xmflv.com/?url=",
+   "ext": {
+    "header": {
+     "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/110.0.0.0 Safari/537.36 Edg/110.0.1587.57"
+    }
+   }
+  }
+ ],
+ "flags": [
+  "youku",
+  "qq",
+  "iqiyi",
+  "qiyi",
+  "letv",
+  "sohu",
+  "tudou",
+  "pptv",
+  "mgtv",
+  "wasu",
+  "bilibili",
+  "renrenmi"
+ ],
+ "lives": [
+  {
+   "name": "高清直播",
+   "type": 0,
+   "url": "https://gh-proxy.org/https://raw.githubusercontent.com/LZS-sq/tvbox/main/live_hd.m3u",
+   "epg": "http://epg.51zmt.top:8000/e.xml"
+  }
+ ],
+ "sites": [
+  {
+   "key": "ddrk",
+   "name": "影视·低端",
+   "type": 3,
+   "api": "csp_Ddrk",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/LZS-sq/tvbox/main/jar/fan.jar;md5;88c55af008dbd9344f3cf95e6f426a2a"
+  },
+  {
+   "key": "xinsj",
+   "name": "影视·新视觉",
+   "type": 3,
+   "api": "csp_Xinsj",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://www.hdmyy.com/",
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/LZS-sq/tvbox/main/jar/fan.jar;md5;88c55af008dbd9344f3cf95e6f426a2a"
+  },
+  {
+   "key": "libvio",
+   "name": "影视·LibVio",
+   "type": 3,
+   "api": "csp_Libvio",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://www.libvio.pw/",
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/LZS-sq/tvbox/main/jar/fan.jar;md5;88c55af008dbd9344f3cf95e6f426a2a"
+  },
+  {
+   "key": "auete",
+   "name": "影视·奥特",
+   "type": 3,
+   "api": "csp_Auete",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://auete.pro/",
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/LZS-sq/tvbox/main/jar/fan.jar;md5;88c55af008dbd9344f3cf95e6f426a2a"
+  },
+  {
+   "key": "ygp",
+   "name": "影视·新片预告",
+   "type": 3,
+   "api": "csp_YGP",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/LZS-sq/tvbox/main/jar/fan.jar;md5;88c55af008dbd9344f3cf95e6f426a2a"
+  },
+  {
+   "key": "nangua",
+   "name": "影视·南瓜",
+   "type": 3,
+   "api": "csp_NanGua",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/LZS-sq/tvbox/main/jar/kd.jar;md5;5543dae038ce2248e7759e9cbca295b9"
+  },
+  {
+   "key": "yqkan",
+   "name": "影视·一起看",
+   "type": 3,
+   "api": "csp_YQKan",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/LZS-sq/tvbox/main/jar/kd.jar;md5;5543dae038ce2248e7759e9cbca295b9"
+  },
+  {
+   "key": "kunyu77",
+   "name": "影视·七七",
+   "type": 3,
+   "api": "csp_Kunyu77",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/LZS-sq/tvbox/main/jar/kd.jar;md5;5543dae038ce2248e7759e9cbca295b9"
+  },
+  {
+   "key": "sp33",
+   "name": "影视·三三",
+   "type": 3,
+   "api": "csp_SP33",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/LZS-sq/tvbox/main/jar/kd.jar;md5;5543dae038ce2248e7759e9cbca295b9"
+  },
+  {
+   "key": "cs1369",
+   "name": "影视·九六",
+   "type": 3,
+   "api": "csp_Cs1369",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/LZS-sq/tvbox/main/jar/kd.jar;md5;5543dae038ce2248e7759e9cbca295b9"
+  },
+  {
+   "key": "nanfang",
+   "name": "影视·南坊",
+   "type": 3,
+   "api": "csp_AppMao",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "FbjCcU1KqpC5pkRX4Q3D+NciPclIFs4EHzRV89m3pENRS6PivxPrlXvH/4efUSWwUCWwwk8srkIDSXN9RIJkSCZPJqnRikLRakBH0XBB6uNlX6XgMjhUKBTbBXopnsWdvXX6OowIBLQ78wghs3yRbgJxOYvrglBVIeI4cTcDGxixtMJ+yL0zE9g1d+N2RH4JERZh3CoYXSO1hH420ARbjt08lerroREmfGoT8JEGfTFW3MrK3hWueIyRsyOllsj/P87VXSxEVLnwNm4fos8lCFL74+azvs61n89svqg=",
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/LZS-sq/tvbox/main/jar/kd.jar;md5;5543dae038ce2248e7759e9cbca295b9"
+  },
+  {
+   "key": "hehe",
+   "name": "影视·嘿嘿",
+   "type": 3,
+   "api": "csp_AppMao",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "FbjDcUxPqpfNr0QF4QvE6sExbcBEGIRZVnQTs7Kyyk1SScOZ8j/C1ATO/eqjASKwdHWA2zQtjGMwVDA+Ttluew9LCZzZnFyFNWEAlX0KjLdiSaX+NDNVdVG1JjEvnt3n7STfbcZ8C5QA+hYk60bwQH58e7eO7msRAJ0ZbmFDDly40NBDxuYsAq8lZuJzVkw0ZkMhqBM9YRPP8mMU/CJYsuBptunppHVQfFQjk8wxXjVRsNe75CuoY+zt9w+Smcm9PL37bGJHS6+1cFg1xMgqVxqvyPfuq5Dvyo1q66Q1NXwhDe4x21KVg4iRMET6Z3Jna25wcmku6xbznbFxlZqH3DqtpBKXLcNrx6n6vgn+/lHRmp5g13bG1xc/jwO78tZL0Pei6A==",
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/LZS-sq/tvbox/main/jar/kd.jar;md5;5543dae038ce2248e7759e9cbca295b9"
+  },
+  {
+   "key": "xingqi",
+   "name": "影视·星奇",
+   "type": 3,
+   "api": "csp_AppMao",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "FbjDcUxPqpfNr0QF4QvE6sExbd4UXJxJXzdL462ywU1XScGa5G6Hj0/c+Ou1GW6rdX6N2XIhnD46QzIsRoZ8bk4fG4OYi0iCaWwRj2ddkacwFqHtLjQhalHqIy0+kpiTv2eOfJYxTshgrxcJ+g3lEHx7ZLC9kB1TCfZUSHwqHB3tt6V/1OhRENIOZNRFfXVBEFd7jQg+J06kjCAF7z1Bt8hRvMjC2VcbQXsEz8MCZDgu06C9/wirWcTa/wWJsfT+Z7fXaDs+dIWMYiwf6td5CWTx6LfL6eTuiMhs2KU5Byw9F+4Y/AHBg4r+LEe+Hm4EM2d8X3ca5zHSj+kjmpXOiGDo4TalFqgTq67eggmthCbV2d131SKc03V+5gruudQQk/Tb9e4lg6SQhA9/5kWOOM/LRmkqIxSt6d0wpu7yKKh65enwKbgasc93/HnGr6W4LuZjf6eYnS2GgRzWRE0fT5lYNmxnWeRnYuLhoZbDqslAfJzg",
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/LZS-sq/tvbox/main/jar/kd.jar;md5;5543dae038ce2248e7759e9cbca295b9"
+  },
+  {
+   "key": "maolv",
+   "name": "影视·毛驴",
+   "type": 3,
+   "api": "csp_MLYS",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://www.maolvys.com/",
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/LZS-sq/tvbox/main/jar/kd.jar;md5;5543dae038ce2248e7759e9cbca295b9"
+  },
+  {
+   "key": "mengmi",
+   "name": "影视·萌米",
+   "type": 3,
+   "api": "csp_AppMao",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "FbjDcUxPqpfNr0QF4QvEpcoxMMdAA5wQTClJt+Hxgw4VXJLfrTSRjQjA6r70U2ONX3iG4lQWk1cgXQMSUZpbUzIYJ6iQs3+gcUVDp1lz6rcrGqDtCW4hfAf9JSR025m0+TGWMsZkVg==",
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/LZS-sq/tvbox/main/jar/kd.jar;md5;5543dae038ce2248e7759e9cbca295b9"
+  },
+  {
+   "key": "nongmin",
+   "name": "影视·农民",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "http://xhztv.top/xhz/sub/农民影视.json",
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/LZS-sq/tvbox/main/jar/ysm.jar;md5;69dadb9a99a618ea9e2f4e2b92968e41"
+  },
+  {
+   "key": "bili",
+   "name": "影视·哔哩哔哩",
+   "type": 3,
+   "api": "csp_Bili",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "http://xhztv.top/xhz/sub/Bili.json",
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/LZS-sq/tvbox/main/jar/ysm.jar;md5;69dadb9a99a618ea9e2f4e2b92968e41"
+  },
+  {
+   "key": "sixv",
+   "name": "影视·新6V",
+   "type": 3,
+   "api": "csp_SixV",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "http://www.xb6v.com/",
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/LZS-sq/tvbox/main/jar/ysm.jar;md5;69dadb9a99a618ea9e2f4e2b92968e41"
+  },
+  {
+   "key": "shuailv",
+   "name": "影视·率率",
+   "type": 3,
+   "api": "csp_AppLd",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "FbjSZ1FapovNr0QF4QvEpcoxb5gWXdQJE2MXqLG6ykBcSsOR7TnDygTd5bXnCjGuLD/PknUhkn0yQ2NzCIxgZAkPAofMgEqVYlhBvnhU8N1VerP8K2NTNgP+NxESztO6",
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/LZS-sq/tvbox/main/jar/ysm.jar;md5;69dadb9a99a618ea9e2f4e2b92968e41"
+  },
+  {
+   "key": "qiyou",
+   "name": "影视·奇优",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "http://xhztv.top/xhz/sub/奇优.json",
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/LZS-sq/tvbox/main/jar/ysm.jar;md5;69dadb9a99a618ea9e2f4e2b92968e41"
+  },
+  {
+   "key": "renren4k",
+   "name": "影视·人人4K",
+   "type": 3,
+   "api": "csp_RenRen",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/LZS-sq/tvbox/main/jar/wyby.jar;md5;51c3f0fdf9f577fde3339a0adc818e1a"
+  },
+  {
+   "key": "jike4k",
+   "name": "影视·即刻4K",
+   "type": 3,
+   "api": "csp_Jike",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/LZS-sq/tvbox/main/jar/wyby.jar;md5;51c3f0fdf9f577fde3339a0adc818e1a"
+  },
+  {
+   "key": "shuangxing4k",
+   "name": "影视·双星4K",
+   "type": 3,
+   "api": "csp_ShuangXing",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/LZS-sq/tvbox/main/jar/wyby.jar;md5;51c3f0fdf9f577fde3339a0adc818e1a"
+  },
+  {
+   "key": "yidong4k",
+   "name": "影视·移动4K",
+   "type": 3,
+   "api": "csp_Yidong4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/LZS-sq/tvbox/main/jar/wyby.jar;md5;51c3f0fdf9f577fde3339a0adc818e1a"
+  }
+ ]
+}
