@@ -11,7 +11,7 @@
         "quickSearch": 1
       },
       "fail": 0,
-      "ok": "2026-12-31",
+      "ok": "2027-01-01",
       "active": true
     },
     {
@@ -24,7 +24,7 @@
         "quickSearch": 1
       },
       "fail": 0,
-      "ok": "2026-12-31",
+      "ok": "2027-01-01",
       "active": true
     },
     {
@@ -37,7 +37,7 @@
         "quickSearch": 1
       },
       "fail": 0,
-      "ok": "2026-12-31",
+      "ok": "2027-01-01",
       "active": true
     },
     {
@@ -50,7 +50,7 @@
         "quickSearch": 1
       },
       "fail": 0,
-      "ok": "2026-12-31",
+      "ok": "2027-01-01",
       "active": true
     },
     {
@@ -63,7 +63,7 @@
         "quickSearch": 1
       },
       "fail": 0,
-      "ok": "2026-12-31",
+      "ok": "2027-01-01",
       "active": true
     },
     {
@@ -76,7 +76,7 @@
         "quickSearch": 1
       },
       "fail": 0,
-      "ok": "2026-12-31",
+      "ok": "2027-01-01",
       "active": true
     },
     {
@@ -89,7 +89,7 @@
         "quickSearch": 1
       },
       "fail": 0,
-      "ok": "2026-12-31",
+      "ok": "2027-01-01",
       "active": true
     },
     {
@@ -102,7 +102,7 @@
         "quickSearch": 1
       },
       "fail": 0,
-      "ok": "2026-12-31",
+      "ok": "2027-01-01",
       "active": true
     },
     {
@@ -115,7 +115,7 @@
         "quickSearch": 1
       },
       "fail": 0,
-      "ok": "2026-12-31",
+      "ok": "2027-01-01",
       "active": true
     },
     {
@@ -128,7 +128,7 @@
         "quickSearch": 1
       },
       "fail": 0,
-      "ok": "2026-12-31",
+      "ok": "2027-01-01",
       "active": true
     },
     {
@@ -141,7 +141,7 @@
         "quickSearch": 1
       },
       "fail": 0,
-      "ok": "2026-12-31",
+      "ok": "2027-01-01",
       "active": true
     },
     {
@@ -154,7 +154,33 @@
         "quickSearch": 1
       },
       "fail": 0,
-      "ok": "2026-12-31",
+      "ok": "2027-01-01",
+      "active": true
+    },
+    {
+      "def": {
+        "key": "www.huyaapi.com",
+        "name": "影视·虎牙资源",
+        "type": 1,
+        "api": "https://www.huyaapi.com/api.php/provide/vod",
+        "searchable": 1,
+        "quickSearch": 1
+      },
+      "fail": 0,
+      "ok": "2027-01-01",
+      "active": true
+    },
+    {
+      "def": {
+        "key": "hhzyapi.com",
+        "name": "影视·火狐资源",
+        "type": 1,
+        "api": "https://hhzyapi.com/api.php/provide/vod",
+        "searchable": 1,
+        "quickSearch": 1
+      },
+      "fail": 0,
+      "ok": "2027-01-01",
       "active": true
     }
   ]
